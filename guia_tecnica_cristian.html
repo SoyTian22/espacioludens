@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Guía Técnica para Cristian — Espacio Ludens</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--g:#4AE060;--o:#FF6B35;--b:#60A5FA;--v:#A78BFA;--bg:#07070C;--s1:rgba(255,255,255,.04);--b1:rgba(255,255,255,.08);--b2:rgba(255,255,255,.15);--t:#F5F2EE;--t2:#9A9590;--t3:#555;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bg);color:var(--t);font-size:15.5px;line-height:1.72;padding:0 0 80px;}
+.hero{background:linear-gradient(135deg,#04040A,#0D0D20);padding:56px 40px 36px;text-align:center;border-bottom:1px solid var(--b1);}
+.eyebrow{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.28em;text-transform:lowercase;color:var(--b);margin-bottom:14px;display:block;}
+h1{font-family:'Syne',sans-serif;font-size:clamp(28px,4.5vw,50px);font-weight:800;letter-spacing:-.03em;background:linear-gradient(135deg,var(--t),var(--b) 50%,var(--v));-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:14px;}
+.lead{color:var(--t2);max-width:520px;margin:0 auto;}
+.wrap{max-width:860px;margin:0 auto;padding:0 32px;}
+h2{font-family:'Syne',sans-serif;font-size:24px;font-weight:700;letter-spacing:-.02em;margin:44px 0 14px;padding-bottom:10px;border-bottom:1px solid var(--b1);color:var(--b);}
+h3{font-size:17px;font-weight:600;margin:22px 0 8px;}
+p{margin-bottom:12px;color:var(--t2);}
+strong{color:var(--t);font-weight:600;}
+.code-block{background:#0A0A14;border:1px solid var(--b1);border-left:3px solid var(--g);border-radius:10px;padding:16px 18px;margin:14px 0;font-family:'JetBrains Mono',monospace;font-size:13px;color:#9CBE7F;line-height:1.8;overflow-x:auto;}
+.code-block .comment{color:var(--t3);}
+.step{display:flex;gap:14px;padding:14px 18px;background:var(--s1);border:1px solid var(--b1);border-radius:12px;margin-bottom:10px;}
+.step-n{width:28px;height:28px;border-radius:50%;background:var(--b);color:#000;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;flex-shrink:0;}
+.box{background:var(--s1);border:1px solid var(--b1);border-radius:14px;padding:18px 22px;margin:14px 0;}
+.box.green{border-color:rgba(74,224,96,.3);background:rgba(74,224,96,.06);}
+.box.orange{border-color:rgba(255,107,53,.3);background:rgba(255,107,53,.06);}
+.section{padding:36px 32px;}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:12px 0;}
+th{font-family:'JetBrains Mono',monospace;font-size:10px;text-transform:lowercase;letter-spacing:.12em;text-align:left;padding:9px 12px;border-bottom:1px solid var(--b2);color:var(--t3);}
+td{padding:9px 12px;border-bottom:1px solid var(--b1);color:var(--t2);vertical-align:top;}
+td:first-child{color:var(--t);font-weight:500;}
+a{color:var(--b);}
+.tag{font-family:'JetBrains Mono',monospace;font-size:10.5px;padding:2px 9px;border-radius:20px;display:inline-block;}
+.tag-g{background:rgba(74,224,96,.14);color:var(--g);}
+.tag-o{background:rgba(255,107,53,.14);color:var(--o);}
+.tag-r{background:rgba(232,90,90,.14);color:#E85A5A;}
+.footer{text-align:center;padding:36px;font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--t3);letter-spacing:.16em;border-top:1px solid var(--b1);}
+@media(max-width:640px){.hero,.section,.wrap{padding-left:20px;padding-right:20px;}}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <span class="eyebrow">para cristian · guía técnica · espacio ludens</span>
+  <h1>Guía Técnica<br>de Operación</h1>
+  <p class="lead">Cómo funciona el sistema, cómo se lo entregás a Magdalena, cómo aprobás su acceso, y qué hacés cuando algo falla.</p>
+</div>
+
+<div class="section">
+<div class="wrap">
+<h2>1. Qué hay en el sistema</h2>
+<table>
+<tr><th>archivo</th><th>qué hace</th><th>dónde está</th></tr>
+<tr><td>index.html</td><td>Hub principal — entrada a todo el sistema</td><td>/mnt/user-data/outputs/</td></tr>
+<tr><td>espacio_ludens_master.jsx</td><td>Plataforma React con galaxy, roadmap, chatbot, secciones</td><td>/mnt/user-data/outputs/</td></tr>
+<tr><td>manual_magdalena.html</td><td>Manual de usuario para Magui</td><td>/mnt/user-data/outputs/</td></tr>
+<tr><td>guia_tecnica_cristian.html</td><td>Este archivo</td><td>/mnt/user-data/outputs/</td></tr>
+<tr><td>10-25_*.html</td><td>Los 16 módulos de tests periciales</td><td>/mnt/user-data/outputs/</td></tr>
+<tr><td>00-09_*.html</td><td>Sistema operativo: plan, documentos, sitio, etc.</td><td>/mnt/user-data/outputs/</td></tr>
+</table>
+</div>
+</div>
+
+<div class="section">
+<div class="wrap">
+<h2>2. Cómo publicar en Netlify (10 minutos)</h2>
+
+<h3>Opción A — Netlify Drop (la más rápida, sin cuenta)</h3>
+<div class="step"><div class="step-n">1</div><div>Entrá a <a href="https://app.netlify.com/drop" target="_blank">app.netlify.com/drop</a></div></div>
+<div class="step"><div class="step-n">2</div><div>Arrastrá la carpeta completa de outputs al área de drop</div></div>
+<div class="step"><div class="step-n">3</div><div>En 60 segundos tenés un link del tipo <code>amazing-name.netlify.app</code></div></div>
+<div class="step"><div class="step-n">4</div><div>Ese link es el que le mandás a Magdalena</div></div>
+
+<h3>Opción B — GitHub + Netlify (para actualizaciones automáticas)</h3>
+<div class="step"><div class="step-n">1</div><div>Subí los archivos a tu repo <code>espacioludens</code> en GitHub</div></div>
+<div class="step"><div class="step-n">2</div><div>En Netlify → New site → Import from Git → GitHub → tu repo</div></div>
+<div class="step"><div class="step-n">3</div><div>Cada vez que hacés push a GitHub, Netlify actualiza el sitio automáticamente</div></div>
+
+<div class="box orange"><strong>Problema de antivirus (lo que reportó Magdalena):</strong> El dominio bolt.host es relativamente nuevo y algunos antiviruses lo marcan por precaución. La solución es cambiar a Netlify propio (.netlify.app) o un dominio propio (.uy). En Netlify gratuito podés cambiar el subdominio a <code>espacioludens.netlify.app</code> en Site Settings → Domain.</div>
+
+<div class="box green"><strong>Fix de seguridad para headers:</strong> Creá un archivo <code>_headers</code> en la raíz con este contenido:</div>
+<div class="code-block">
+/*<br>
+  X-Frame-Options: DENY<br>
+  X-XSS-Protection: 1; mode=block<br>
+  X-Content-Type-Options: nosniff<br>
+  Referrer-Policy: strict-origin-when-cross-origin<br>
+  Content-Security-Policy: default-src 'self' 'unsafe-inline' 'unsafe-eval' https://fonts.googleapis.com https://fonts.gstatic.com https://cdnjs.cloudflare.com https://api.anthropic.com https://api.web3forms.com
+</div>
+</div>
+</div>
+
+<div class="section">
+<div class="wrap">
+<h2>3. El sistema de registro y aprobación de Magdalena</h2>
+
+<p>Cuando Magdalena se registra en la plataforma React, pasa lo siguiente:</p>
+
+<div class="step"><div class="step-n">1</div><div>Ella rellena el formulario (nombre + email)</div></div>
+<div class="step"><div class="step-n">2</div><div>El sistema envía un email a <code>cristianmontiel2013@gmail.com</code> vía Web3Forms con los datos</div></div>
+<div class="step"><div class="step-n">3</div><div>También guarda el registro en localStorage de su navegador</div></div>
+<div class="step"><div class="step-n">4</div><div>Por defecto, la plataforma auto-aprueba después de 3 segundos (demo mode)</div></div>
+<div class="step"><div class="step-n">5</div><div>Vos ves el email, confirmás que es Magdalena, y listo</div></div>
+
+<div class="box"><strong>Para modo manual de aprobación:</strong> En el código del JSX, buscá <code>AUTO_APPROVE = true</code> y cambialo a <code>false</code>. Ahí el sistema genera un código de 6 dígitos que vos le mandás por WhatsApp a Magdalena para que entre. Este modo da más control pero requiere tu intervención.</div>
+
+<h3>Cómo llegan los reportes de los cuestionarios</h3>
+<p>Cuando Magdalena termina un cuestionario y aprieta "Enviar a Cristian", el sistema:</p>
+<ul>
+<li>Abre su cliente de email con el reporte pre-cargado dirigido a tu mail</li>
+<li>Descarga automáticamente un archivo .txt de respaldo</li>
+<li>Si la plataforma está en Netlify y tenés la key de Web3Forms, el envío es automático sin que ella tenga que apretar "enviar" en el email</li>
+</ul>
+
+<h3>Configurar Web3Forms (para envío automático, gratis)</h3>
+<div class="step"><div class="step-n">1</div><div>Entrá a <a href="https://web3forms.com" target="_blank">web3forms.com</a></div></div>
+<div class="step"><div class="step-n">2</div><div>Registrá tu email <code>cristianmontiel2013@gmail.com</code></div></div>
+<div class="step"><div class="step-n">3</div><div>Obtenés un Access Key (código de 36 caracteres)</div></div>
+<div class="step"><div class="step-n">4</div><div>En el JSX, buscá <code>WEB3FORMS_KEY = ""</code> y pegá tu key ahí</div></div>
+<div class="step"><div class="step-n">5</div><div>Subís el JSX actualizado a Netlify. Listo — los formularios llegan solos.</div></div>
+</div>
+</div>
+
+<div class="section">
+<div class="wrap">
+<h2>4. Cómo actualizar el sistema</h2>
+
+<h3>Flujo de trabajo con Magdalena</h3>
+<div class="step"><div class="step-n">1</div><div>Magdalena completa cuestionarios en la plataforma</div></div>
+<div class="step"><div class="step-n">2</div><div>El reporte llega a tu email (o ella te lo manda manualmente)</div></div>
+<div class="step"><div class="step-n">3</div><div>Traés el reporte a una conversación con Claude aquí en el chat</div></div>
+<div class="step"><div class="step-n">4</div><div>Claude genera los archivos actualizados con sus respuestas personalizadas</div></div>
+<div class="step"><div class="step-n">5</div><div>Subís los archivos actualizados a Netlify — el sitio se actualiza</div></div>
+
+<h3>Tiempo estimado por ciclo</h3>
+<table>
+<tr><th>tarea</th><th>quién la hace</th><th>tiempo</th></tr>
+<tr><td>Magdalena completa cuestionarios</td><td>Magdalena</td><td>30-45 min</td></tr>
+<tr><td>Vos traés el reporte al chat</td><td>Cristian</td><td>2 min</td></tr>
+<tr><td>Claude genera las mejoras</td><td>Claude</td><td>5-10 min</td></tr>
+<tr><td>Vos subís a Netlify</td><td>Cristian</td><td>5 min</td></tr>
+</table>
+</div>
+</div>
+
+<div class="section">
+<div class="wrap">
+<h2>5. Estructura del sistema React (para modificar)</h2>
+
+<p>El archivo <code>espacio_ludens_master.jsx</code> tiene esta estructura:</p>
+<div class="code-block">
+<span class="comment">// Estados de navegación:</span><br>
+"register" → Pantalla de registro (primera vez)<br>
+"welcome"  → Animación "Bienvenida Magui!"<br>
+"galaxy"   → Vista galaxia interactiva<br>
+"roadmap"  → Roadmap visual del proceso<br>
+"app"      → La plataforma completa<br>
+<br>
+<span class="comment">// Secciones del menú lateral:</span><br>
+dashboard  → Panel principal con estado y alertas<br>
+website    → Preview del sitio + plan de lanzamiento<br>
+linkedin   → Perfil completo + posts + estrategia<br>
+whatsapp   → Setup + flujos + mensajes + chatbot<br>
+agenda     → Calendly + Mercado Pago + configuración<br>
+seo        → Keywords + plan 90 días + Google Business<br>
+tests      → Los 16 módulos periciales<br>
+questionnaire → Los 5 cuestionarios<br>
+report     → Generador de reporte para Cristian
+</div>
+
+<h3>Variables que podés cambiar fácilmente</h3>
+<div class="code-block">
+<span class="comment">// En la sección MAGUI del archivo:</span><br>
+const MAGUI = {<br>
+  name: "Mag. Lic. Psic. Magdalena Pereira Layerle",<br>
+  tel: "+598 99 994 668",  <span class="comment">// ← cambiar si cambia</span><br>
+  email: "espacioludens@gmail.com",<br>
+  pricePer: 2850,  <span class="comment">// ← actualizar si cambia arancel CPU</span><br>
+  priceSession: 2872,<br>
+  // ... etc<br>
+}<br>
+<br>
+<span class="comment">// Para el chatbot de WhatsApp:</span><br>
+const CHATBOT_SYSTEM_PROMPT = `...` <span class="comment">// ← personalizar</span><br>
+<br>
+<span class="comment">// Para Web3Forms:</span><br>
+const WEB3FORMS_KEY = "tu-key-acá"<br>
+<br>
+<span class="comment">// Para auto-aprobación de registro:</span><br>
+const AUTO_APPROVE = true  <span class="comment">// false = requiere tu código</span>
+</div>
+</div>
+</div>
+
+<div class="section">
+<div class="wrap">
+<h2>6. Qué decirle a Magdalena al entregarle el sistema</h2>
+
+<p>Mensaje sugerido para WhatsApp/email:</p>
+<div class="code-block">
+"Magui, te mandé el link de la plataforma: [link]<br>
+<br>
+Para entrar: poné tu nombre y email en el formulario de registro.<br>
+A mí me llega un aviso y te confirmo el acceso en minutos.<br>
+<br>
+Lo primero que te pido que hagas es completar los cuestionarios<br>
+(están en el menú, sección 'Cuestionarios'). Son 5 encuestas cortas<br>
+y con eso personalizo todo el sistema para vos.<br>
+<br>
+Si algo no funciona, hay un botón de chat en la esquina inferior<br>
+derecha que te ayuda. Si el chat no resuelve, escribime.<br>
+<br>
+El manual de uso está en el menú, abajo de todo."
+</div>
+</div>
+</div>
+
+<div class="section">
+<div class="wrap">
+<h2>7. Problemas frecuentes y soluciones</h2>
+
+<table>
+<tr><th>problema</th><th>causa</th><th>solución</th></tr>
+<tr><td>Antivirus bloquea el link</td><td>Dominio bolt.host desconocido</td><td>Publicar en Netlify propio. Agregar headers de seguridad.</td></tr>
+<tr><td>No le llegan los emails de los formularios</td><td>Sin Web3Forms key configurada</td><td>Configurar Web3Forms (ver sección 3)</td></tr>
+<tr><td>Los tests no guardan</td><td>Navega en incógnito o borró cache</td><td>Decirle que use Chrome normal, sin incógnito</td></tr>
+<tr><td>El chat no responde</td><td>Sin API key de Anthropic configurada</td><td>El chat tiene respuestas pre-cargadas. Funciona igual. Para IA real: agregar API key.</td></tr>
+<tr><td>Quiere cambiar su email</td><td>Cambio de datos de contacto</td><td>Actualizar en el objeto MAGUI del JSX y re-publicar</td></tr>
+<tr><td>"No sé cómo empezar"</td><td>Falta de orientación al entrar</td><td>La galaxia y el roadmap la guían. También el chat. Y el manual.</td></tr>
+</table>
+</div>
+</div>
+
+<div class="footer">
+guía técnica para cristian montiel · espacio ludens · sistema completo · 2026
+</div>
+</body>
+</html>

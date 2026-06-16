@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Manual de Uso — Espacio Ludens para Magdalena</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--g:#4AE060;--o:#FF6B35;--b:#60A5FA;--v:#A78BFA;--bg:#07070C;--s1:rgba(255,255,255,.04);--s2:rgba(255,255,255,.07);--b1:rgba(255,255,255,.08);--b2:rgba(255,255,255,.15);--t:#F5F2EE;--t2:#9A9590;--t3:#555;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bg);color:var(--t);font-size:16px;line-height:1.7;padding:0 0 80px;}
+.hero{background:linear-gradient(135deg,#04040A,#0D0D20);padding:60px 40px 40px;text-align:center;border-bottom:1px solid var(--b1);}
+.eyebrow{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.28em;text-transform:lowercase;color:var(--g);margin-bottom:16px;display:block;}
+h1{font-family:'Syne',sans-serif;font-size:clamp(32px,5vw,56px);font-weight:800;letter-spacing:-.03em;background:linear-gradient(135deg,var(--t),var(--g) 50%,var(--o));-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:16px;}
+.lead{font-size:17px;color:var(--t2);max-width:580px;margin:0 auto;}
+.wrap{max-width:860px;margin:0 auto;padding:0 32px;}
+h2{font-family:'Syne',sans-serif;font-size:26px;font-weight:700;letter-spacing:-.02em;margin:48px 0 16px;padding-bottom:10px;border-bottom:1px solid var(--b1);}
+h2 span{color:var(--g);}
+h3{font-size:18px;font-weight:600;margin:24px 0 8px;}
+p{margin-bottom:12px;color:var(--t2);}
+strong{color:var(--t);font-weight:600;}
+.step-list{list-style:none;display:flex;flex-direction:column;gap:10px;margin:14px 0;}
+.step-list li{display:flex;gap:14px;align-items:flex-start;padding:14px 18px;background:var(--s1);border:1px solid var(--b1);border-radius:12px;}
+.step-n{width:28px;height:28px;border-radius:50%;background:var(--g);color:#000;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;flex-shrink:0;margin-top:1px;}
+.step-n.blue{background:var(--b);}
+.step-n.orange{background:var(--o);}
+.step-n.purple{background:var(--v);}
+.box{background:var(--s1);border:1px solid var(--b1);border-radius:16px;padding:20px 24px;margin:16px 0;}
+.box.green{border-color:rgba(74,224,96,.3);background:rgba(74,224,96,.06);}
+.box.orange{border-color:rgba(255,107,53,.3);background:rgba(255,107,53,.06);}
+.box.red{border-color:rgba(232,90,90,.3);background:rgba(232,90,90,.06);}
+.tag{display:inline-flex;align-items:center;padding:3px 10px;border-radius:20px;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:.04em;}
+.tag-g{background:rgba(74,224,96,.14);color:var(--g);border:1px solid rgba(74,224,96,.25);}
+.tag-o{background:rgba(255,107,53,.14);color:var(--o);border:1px solid rgba(255,107,53,.25);}
+.tag-r{background:rgba(232,90,90,.14);color:#E85A5A;border:1px solid rgba(232,90,90,.25);}
+.section{padding:40px 32px;}
+.section:nth-child(odd){background:rgba(255,255,255,.01);}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px;}
+th{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.14em;text-transform:lowercase;text-align:left;padding:10px 14px;border-bottom:1px solid var(--b2);color:var(--t3);}
+td{padding:10px 14px;border-bottom:1px solid var(--b1);color:var(--t2);}
+td:first-child{color:var(--t);font-weight:500;}
+.faq-item{border-bottom:1px solid var(--b1);padding:16px 0;}
+.faq-q{font-weight:600;color:var(--t);margin-bottom:6px;}
+.faq-a{font-size:14.5px;color:var(--t2);}
+.footer{text-align:center;padding:40px;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--t3);letter-spacing:.16em;border-top:1px solid var(--b1);}
+@media(max-width:640px){.hero,.section,.wrap{padding-left:20px;padding-right:20px;}h1{font-size:30px;}}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <span class="eyebrow">espacio ludens · manual de usuario · para magdalena</span>
+  <h1>Cómo usar<br>tu plataforma</h1>
+  <p class="lead">Guía paso a paso. Sin tecnicismos. Para que puedas usar todo el sistema sola, sin necesitar llamar a Cristian cada vez.</p>
+</div>
+
+<div class="section">
+<div class="wrap">
+<h2><span>1.</span> Cómo acceder</h2>
+<p>La plataforma es un archivo que abrís en tu navegador (Chrome, Firefox, Edge — el que uses). No necesitás instalar nada.</p>
+<ol class="step-list">
+  <li><div class="step-n">1</div><div><strong>Abrí el archivo index.html</strong> que te mandó Cristian, o entrá al link que te dio.</div></li>
+  <li><div class="step-n">2</div><div><strong>Registrate la primera vez</strong> — ponés tu nombre y tu email. Cristian recibe un aviso y te da acceso.</div></li>
+  <li><div class="step-n">3</div><div>La próxima vez que entres, <strong>ya te reconoce automáticamente</strong> desde esa misma computadora y navegador.</div></li>
+</ol>
+<div class="box orange"><strong>Importante:</strong> La plataforma guarda tus datos en la memoria de TU computadora. Si usás otro navegador o borrás el historial, vas a tener que registrarte de nuevo. Por eso te recomendamos usar siempre el mismo navegador.</div>
+</div>
+</div>
+
+<div class="section">
+<div class="wrap">
+<h2><span>2.</span> La pantalla principal</h2>
+<p>Cuando entrás, ves el <strong>Dashboard</strong> — tu panel de control. Ahí ves de un vistazo:</p>
+<ul class="step-list">
+  <li><div class="step-n blue">A</div><div><strong>Estado de tu presencia online</strong> — qué está funcionando y qué falta</div></li>
+  <li><div class="step-n blue">B</div><div><strong>Acciones urgentes</strong> — ordenadas por impacto, de mayor a menor</div></li>
+  <li><div class="step-n blue">C</div><div><strong>Tu perfil verificado</strong> — los datos que Cristian ya investigó sobre vos</div></li>
+</ul>
+<p>En la barra de la izquierda (o arriba en celular) tenés el menú para navegar a cada sección.</p>
+</div>
+</div>
+
+<div class="section">
+<div class="wrap">
+<h2><span>3.</span> Los cuestionarios</h2>
+<p>Esta es la parte más importante para Cristian. Hay 5 cuestionarios, cada uno con entre 6 y 12 preguntas. No te preocupes si no podés contestarlos todos de una — se guardan solos y podés volver cuando quieras.</p>
+<table>
+<tr><th>cuestionario</th><th>para qué sirve</th><th>tiempo estimado</th></tr>
+<tr><td>Lanzamiento del Sitio</td><td>Decidir cómo y cuándo publicar tu sitio web</td><td>5 minutos</td></tr>
+<tr><td>Identidad de Marca</td><td>Afinar tu voz y tu diferencial profesional</td><td>8 minutos</td></tr>
+<tr><td>Tu Audiencia</td><td>Entender a quién le hablás y qué necesitan</td><td>7 minutos</td></tr>
+<tr><td>Operación y Procesos</td><td>Mejorar tu flujo de trabajo diario</td><td>8 minutos</td></tr>
+<tr><td>Crecimiento</td><td>Definir hacia dónde va Espacio Ludens</td><td>8 minutos</td></tr>
+</table>
+<div class="box green"><strong>Cuando terminás un cuestionario</strong>, el sistema genera un reporte que podés copiar o descargar. Ese archivo se lo mandás a Cristian y él lo usa para personalizar todo.</div>
+<div class="box"><strong>Atajos de teclado:</strong> En las preguntas de opción, podés presionar A, B, C... para elegir. Enter avanza a la siguiente. Backspace vuelve atrás.</div>
+</div>
+</div>
+
+<div class="section">
+<div class="wrap">
+<h2><span>4.</span> Los tests periciales</h2>
+<p>Tenés 16 módulos de tests. Tres tienen el test completo adentro (los podés usar directamente). Los otros 13 son fichas de registro — vos tomás el test con tu material y la ficha calcula los puntajes.</p>
+<div class="box orange"><strong>Privacidad:</strong> Los datos de tus pacientes se guardan solo en tu computadora. Nunca salen a internet. Nunca llegan a Cristian. Son 100% tuyos.</div>
+<ol class="step-list">
+  <li><div class="step-n">1</div><div>Buscá el test que necesitás en el menú <strong>"Tests Periciales"</strong></div></li>
+  <li><div class="step-n">2</div><div>Completá los datos del caso (sin nombre del paciente — usá número de expediente)</div></li>
+  <li><div class="step-n">3</div><div>Cargá los resultados. El sistema calcula puntajes y te muestra la interpretación.</div></li>
+  <li><div class="step-n">4</div><div>Exportá el resumen para tu informe pericial con el botón "Exportar"</div></li>
+</ol>
+</div>
+</div>
+
+<div class="section">
+<div class="wrap">
+<h2><span>5.</span> El sitio web y la agenda</h2>
+<p>El menú "Sitio Web" te muestra cómo va a quedar tu sitio cuando esté publicado. Podés ver las distintas páginas: inicio, quién soy, servicios, agenda y contacto.</p>
+<p>Para publicarlo, el plan más simple es:</p>
+<ol class="step-list">
+  <li><div class="step-n orange">1</div><div>Cristian te manda una carpeta con los archivos del sitio</div></li>
+  <li><div class="step-n orange">2</div><div>Entrás a <strong>app.netlify.com/drop</strong> con tu cuenta de Google</div></li>
+  <li><div class="step-n orange">3</div><div>Arrastrás la carpeta a la ventana — en 2 minutos tenés un link público</div></li>
+  <li><div class="step-n orange">4</div><div>Ese link lo compartís en LinkedIn, Facebook, y WhatsApp</div></li>
+</ol>
+</div>
+</div>
+
+<div class="section">
+<div class="wrap">
+<h2><span>6.</span> WhatsApp Business</h2>
+<p>En la sección "WhatsApp" de la plataforma encontrás:</p>
+<ul class="step-list">
+  <li><div class="step-n purple">A</div><div>Los <strong>6 pasos</strong> para activar WhatsApp Business en tu teléfono</div></li>
+  <li><div class="step-n purple">B</div><div>Los <strong>textos exactos</strong> para copiar y pegar en cada mensaje automático</div></li>
+  <li><div class="step-n purple">C</div><div>Los <strong>flujos de conversación</strong> — qué responder a cada tipo de consulta</div></li>
+</ul>
+<p>Tiempo estimado para configurarlo: 30 minutos.</p>
+</div>
+</div>
+
+<div class="section">
+<div class="wrap">
+<h2><span>7.</span> El botón de chat (ayuda rápida)</h2>
+<p>En la esquina inferior derecha de la plataforma hay un botón de chat. Te da respuestas inmediatas sobre cómo usar cualquier parte del sistema.</p>
+<p>Podés preguntar cosas como:</p>
+<ul class="step-list">
+  <li><div class="step-n">?</div><div>"¿Cómo publico el sitio web?"</div></li>
+  <li><div class="step-n">?</div><div>"¿Dónde configuro WhatsApp?"</div></li>
+  <li><div class="step-n">?</div><div>"¿Cómo mando el reporte a Cristian?"</div></li>
+  <li><div class="step-n">?</div><div>"No encuentro el test de Rorschach"</div></li>
+</ul>
+</div>
+</div>
+
+<div class="section">
+<div class="wrap">
+<h2><span>8.</span> Preguntas frecuentes</h2>
+<div class="faq-item">
+  <div class="faq-q">¿Qué pasa si cierro el navegador?</div>
+  <div class="faq-a">No pasa nada. Todo se guarda automáticamente. Cuando volvés a abrir, está todo donde lo dejaste.</div>
+</div>
+<div class="faq-item">
+  <div class="faq-q">¿Puedo usar la plataforma en el celular?</div>
+  <div class="faq-a">Sí, está diseñada para funcionar en celular también. Algunos módulos de tests son más cómodos de usar en la computadora.</div>
+</div>
+<div class="faq-item">
+  <div class="faq-q">¿Los datos de mis pacientes son seguros?</div>
+  <div class="faq-a">Sí. Todo se guarda en tu computadora. Nada va a internet. Nadie más puede ver esos datos. Cuando exportás un informe, salís solo vos lo que elegís compartir.</div>
+</div>
+<div class="faq-item">
+  <div class="faq-q">¿Necesito internet para usar los tests?</div>
+  <div class="faq-a">Solo para abrir la plataforma la primera vez. Una vez que está abierta, los tests funcionan sin internet.</div>
+</div>
+<div class="faq-item">
+  <div class="faq-q">¿Cómo mando mis respuestas a Cristian?</div>
+  <div class="faq-a">Cuando terminás un cuestionario, el sistema genera un reporte. Apretás "Copiar" o "Descargar" y lo mandás por mail o WhatsApp a Cristian.</div>
+</div>
+<div class="faq-item">
+  <div class="faq-q">¿Qué hago si algo no funciona?</div>
+  <div class="faq-a">Primero probá con el chat de ayuda de la plataforma (botón abajo a la derecha). Si no resuelve, mandá un mensaje a Cristian con una descripción de qué pasó.</div>
+</div>
+<div class="faq-item">
+  <div class="faq-q">¿El antivirus me avisa cuando entro a la plataforma, es seguro?</div>
+  <div class="faq-a">Sí, es seguro. Algunos antivirus marcan sitios nuevos o desconocidos por precaución. La plataforma de Espacio Ludens no tiene código malicioso. Si tu antivirus lo bloquea, podés agregar el link a la lista de sitios seguros, o abrirlo desde Chrome que tiene sus propias verificaciones de seguridad.</div>
+</div>
+</div>
+</div>
+
+<div class="footer">
+espacio ludens · manual de usuario para magdalena pereira · trabajo de cristian montiel · 2026
+</div>
+</body>
+</html>

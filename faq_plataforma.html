@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>FAQ — Espacio Ludens · Preguntas y Respuestas</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--g:#4AE060;--o:#FF6B35;--b:#60A5FA;--v:#A78BFA;--bg:#06060C;--s1:rgba(255,255,255,.04);--b1:rgba(255,255,255,.08);--b2:rgba(255,255,255,.15);--t:#F5F2EE;--t2:#9A9590;--t3:#555;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bg);color:var(--t);font-size:15.5px;line-height:1.72;padding:0 0 100px;}
+.hero{background:linear-gradient(135deg,#04040A,#0D0D20);padding:56px 40px 40px;text-align:center;border-bottom:1px solid var(--b1);}
+.ey{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.28em;text-transform:lowercase;color:var(--g);margin-bottom:14px;display:block;}
+h1{font-family:'Syne',sans-serif;font-size:clamp(28px,5vw,54px);font-weight:800;letter-spacing:-.03em;background:linear-gradient(135deg,var(--t),var(--g) 50%,var(--o));-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:12px;}
+.lead{color:var(--t2);max-width:520px;margin:0 auto;font-size:16px;}
+.wrap{max-width:820px;margin:0 auto;padding:0 32px;}
+.cat{padding:44px 32px 24px;}
+.cat-title{font-family:'Syne',sans-serif;font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:18px;display:flex;align-items:center;gap:12px;padding-bottom:10px;border-bottom:1px solid var(--b1);}
+.cat-title span{font-size:28px;}
+.cat-title em{color:var(--g);font-style:normal;}
+.faq{background:var(--s1);border:1px solid var(--b1);border-radius:14px;margin-bottom:10px;overflow:hidden;}
+.faq-q{padding:16px 20px;cursor:pointer;font-weight:600;font-size:15px;display:flex;justify-content:space-between;align-items:center;gap:14px;user-select:none;}
+.faq-q:hover{background:rgba(255,255,255,.03);}
+.faq-q .arrow{font-size:16px;flex-shrink:0;transition:transform .25s;color:var(--t3);}
+.faq-q.open .arrow{transform:rotate(90deg);color:var(--g);}
+.faq-a{padding:0 20px 16px;color:var(--t2);font-size:14.5px;line-height:1.7;display:none;border-top:1px solid var(--b1);}
+.faq-a.show{display:block;}
+.faq-a code{font-family:'JetBrains Mono',monospace;font-size:12.5px;background:rgba(255,255,255,.06);padding:2px 7px;border-radius:4px;color:var(--g);}
+.faq-a a{color:var(--b);}
+.faq-a .steps{list-style:none;margin:10px 0;}
+.faq-a .steps li{padding:7px 0;border-bottom:1px solid var(--b1);display:flex;gap:10px;align-items:flex-start;}
+.faq-a .steps li .n{width:22px;height:22px;border-radius:50%;background:var(--g);color:#000;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:11px;flex-shrink:0;margin-top:1px;}
+.faq-a .note{background:rgba(74,224,96,.08);border:1px solid rgba(74,224,96,.2);border-radius:9px;padding:12px 14px;margin-top:10px;font-size:13.5px;}
+.faq-a .warn{background:rgba(232,90,90,.07);border:1px solid rgba(232,90,90,.2);border-radius:9px;padding:12px 14px;margin-top:10px;font-size:13.5px;}
+.footer{text-align:center;padding:36px;font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--t3);letter-spacing:.16em;border-top:1px solid var(--b1);margin-top:20px;}
+@media(max-width:640px){.hero,.cat,.wrap{padding-left:18px;padding-right:18px;}h1{font-size:28px;}}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <span class="ey">espacio ludens · faq · preguntas y respuestas</span>
+  <h1>Preguntas frecuentes</h1>
+  <p class="lead">Todas las dudas posibles de Magdalena al usar la plataforma — con respuestas detalladas y paso a paso.</p>
+</div>
+
+<!-- ACCESO -->
+<div class="cat"><div class="wrap">
+<div class="cat-title"><span>🔑</span><em>Acceso</em> a la plataforma</div>
+
+<div class="faq"><div class="faq-q" onclick="toggle(this)">¿Cómo entro a la plataforma por primera vez? <span class="arrow">›</span></div>
+<div class="faq-a">Cristian te manda un link (algo como <code>espacioludens.netlify.app</code> o un link de Netlify). Hacés click y se abre en tu navegador. La primera vez aparece una pantalla de registro donde ponés tu nombre y tu email. Una vez que enviás eso, Cristian recibe un aviso y tu acceso queda activo automáticamente en un par de segundos.
+<div class="note">✓ Recomendamos usar <strong>Google Chrome</strong> siempre para la mejor experiencia.</div>
+</div></div>
+
+<div class="faq"><div class="faq-q" onclick="toggle(this)">¿Tengo que crear una cuenta o contraseña? <span class="arrow">›</span></div>
+<div class="faq-a">No. Solo ponés tu nombre y tu email la primera vez. La plataforma guarda tu registro en tu navegador. La próxima vez que entres al mismo link desde la misma computadora y el mismo navegador, te reconoce automáticamente y no pedís nada más.</div></div>
+
+<div class="faq"><div class="faq-q" onclick="toggle(this)">Entré y no recuerdo si ya me registré. ¿Qué hago? <span class="arrow">›</span></div>
+<div class="faq-a">Si ves la pantalla de galaxia o el dashboard, ya estás registrada y todo está bien. Si ves la pantalla de registro, ponés tu nombre y email de nuevo (los mismos de la primera vez) y continuás sin problema.</div></div>
+
+<div class="faq"><div class="faq-q" onclick="toggle(this)">Entré desde otro navegador o computadora y me pide registrarme de nuevo. <span class="arrow">›</span></div>
+<div class="faq-a">Es normal. La plataforma guarda tu sesión en el navegador específico que usás. Si entrás desde otro, se registra de nuevo (con los mismos datos). Todo lo que tenías guardado en el otro navegador no aparece acá, pero podés seguir trabajando normalmente.
+<div class="note">✓ Para no tener este problema, usá siempre el mismo navegador (recomendamos Chrome) en la misma computadora.</div>
+</div></div>
+
+<div class="faq"><div class="faq-q" onclick="toggle(this)">Mi antivirus dice que el link es peligroso. ¿Es seguro? <span class="arrow">›</span></div>
+<div class="faq-a">Sí, es completamente seguro. El problema era que la versión anterior usaba el dominio <code>bolt.host</code>, que algunos antivirus marcan por ser un dominio nuevo o poco conocido. La versión actual está en <code>netlify.app</code>, que es uno de los hostings más confiables del mundo (usado por millones de empresas). Si igualmente te da aviso, podés:
+<ol class="steps">
+  <li><div class="n">1</div><span>Abrir el link en Chrome (que tiene verificación de seguridad propia)</span></li>
+  <li><div class="n">2</div><span>En el aviso del antivirus, click en "Confiar" o "Permitir de todas formas"</span></li>
+  <li><div class="n">3</div><span>Si usás Macfy: en Safari ir a Preferencias → Seguridad → agregar el link a sitios confiables</span></li>
+</ol>
+</div></div>
+
+<div class="faq"><div class="faq-q" onclick="toggle(this)">¿La plataforma funciona en mi celular? <span class="arrow">›</span></div>
+<div class="faq-a">Sí, está diseñada para funcionar en celular. Para los módulos de tests periciales es más cómodo usarlos en la computadora porque implican cargar muchos datos. El chatbot, los cuestionarios y el dashboard funcionan perfecto en móvil.</div></div>
+
+<div class="faq"><div class="faq-q" onclick="toggle(this)">¿Necesito internet para usar la plataforma? <span class="arrow">›</span></div>
+<div class="faq-a">Para abrir la plataforma y usar el chat con IA, sí necesitás internet. Una vez que la página está cargada, los tests y cuestionarios funcionan sin conexión. Los datos que cargás se guardan en tu computadora, no en internet.</div></div>
+</div></div>
+
+<!-- CUESTIONARIOS -->
+<div class="cat"><div class="wrap">
+<div class="cat-title"><span>📋</span><em>Cuestionarios</em> y respuestas</div>
+
+<div class="faq"><div class="faq-q" onclick="toggle(this)">¿Qué son los cuestionarios y por qué son importantes? <span class="arrow">›</span></div>
+<div class="faq-a">Son 5 formularios cortos que Cristian necesita que respondas para personalizar todo el sistema: el sitio web, los mensajes de WhatsApp, el perfil de LinkedIn, la agenda, y el plan de crecimiento. Sin tus respuestas, el sistema tiene información genérica. Con tus respuestas, todo se adapta exactamente a vos.
+<div class="note">✓ Cuanto antes los respondas, más rápido Cristian puede personalizar todo.</div>
+</div></div>
+
+<div class="faq"><div class="faq-q" onclick="toggle(this)">¿Tengo que hacerlos todos de una? <span class="arrow">›</span></div>
+<div class="faq-a">No. Podés hacer uno por día, o interrumpir a la mitad y retomarlo después. Todo se guarda automáticamente. Cuando volvés, el cuestionario retoma donde lo dejaste.</div></div>
+
+<div class="faq"><div class="faq-q" onclick="toggle(this)">Me equivoqué en una respuesta. ¿Puedo cambiarla? <span class="arrow">›</span></div>
+<div class="faq-a">Sí. En cualquier momento podés volver a la sección "Cuestionarios" del menú, elegir el que querés y modificar cualquier respuesta. El botón "anterior" en cada pregunta también te permite retroceder durante el cuestionario.</div></div>
+
+<div class="faq"><div class="faq-q" onclick="toggle(this)">Terminé un cuestionario. ¿Qué hago con el reporte? <span class="arrow">›</span></div>
+<div class="faq-a">Cuando terminás un cuestionario aparece el resultado con tus respuestas. En la sección "Mi Reporte" del menú podés ver todos los cuestionarios juntos y hay tres opciones:
+<ol class="steps">
+  <li><div class="n">1</div><span><strong>Copiar</strong>: copia el texto al portapapeles para pegarlo donde quieras</span></li>
+  <li><div class="n">2</div><span><strong>Descargar</strong>: descarga un archivo .txt en tu computadora</span></li>
+  <li><div class="n">3</div><span><strong>Email a Cristian</strong>: abre tu cliente de email con el reporte ya cargado, solo apretás enviar</span></li>
+</ol>
+</div></div>
+
+<div class="faq"><div class="faq-q" onclick="toggle(this)">¿Cristian puede ver mis respuestas automáticamente? <span class="arrow">›</span></div>
+<div class="faq-a">Solo si vos se las mandás. La plataforma genera el reporte, pero sos vos quien decide enviarlo. Cuando apretás "Email a Cristian" o "Enviar reporte", en ese momento llega a él. Antes de eso, las respuestas están solo en tu computadora.</div></div>
+</div></div>
+
+<!-- TESTS -->
+<div class="cat"><div class="wrap">
+<div class="cat-title"><span>🧪</span><em>Tests</em> periciales</div>
+
+<div class="faq"><div class="faq-q" onclick="toggle(this)">¿Dónde encuentro los módulos de tests? <span class="arrow">›</span></div>
+<div class="faq-a">En el menú lateral, sección "Tests Periciales". Aparecen los 16 módulos como tarjetas. Tocás la que necesitás y se abre el módulo correspondiente.</div></div>
+
+<div class="faq"><div class="faq-q" onclick="toggle(this)">¿Qué diferencia hay entre los tests "completos" y las "fichas"? <span class="arrow">›</span></div>
+<div class="faq-a">
+<strong>Tests completos (3):</strong> El módulo incluye el protocolo completo. Podés usarlo directamente en la sesión. Son el Rorschach (Sistema Exner), Frases de Sacks, e Integración de Oraciones (instrumento propio de Magdalena).<br><br>
+<strong>Fichas de registro (13):</strong> Los tests originales tienen derechos de autor y no se pueden reproducir. Vos los administrás con tu material físico (el kit que ya tenés), y la ficha digital te ayuda a registrar los puntajes, compararlos con el baremo, y sacar las conclusiones. El sistema hace los cálculos, vos ponés los datos.
+</div></div>
+
+<div class="faq"><div class="faq-q" onclick="toggle(this)">¿Los datos de mis pacientes están seguros? <span class="arrow">›</span></div>
+<div class="faq-a">Completamente. Los datos que cargás en los módulos de tests se guardan solo en la memoria de tu computadora (lo que se llama "localStorage" del navegador). Nunca se envían a internet, nunca llegan a Cristian, nunca van a ningún servidor externo. Son 100% tuyos y privados.
+<div class="warn">⚠️ Importante: si borrás el historial o la caché del navegador, esos datos se pierden. Por eso, siempre que terminás de trabajar con un caso, exportá el informe en PDF o descargá el resumen antes de cerrar.</div>
+</div></div>
+
+<div class="faq"><div class="faq-q" onclick="toggle(this)">El módulo de Rorschach: ¿cómo se usa exactamente? <span class="arrow">›</span></div>
+<div class="faq-a">El módulo es para la fase de corrección e interpretación, no para la administración presencial. El flujo es:
+<ol class="steps">
+  <li><div class="n">1</div><span>Administrás el Rorschach con el evaluado de manera presencial (con tus láminas físicas)</span></li>
+  <li><div class="n">2</div><span>Registrás las respuestas tal como las das en la entrevista</span></li>
+  <li><div class="n">3</div><span>Abrís el módulo de Rorschach en la plataforma</span></li>
+  <li><div class="n">4</div><span>Codificás cada respuesta según el Sistema Exner</span></li>
+  <li><div class="n">5</div><span>El sistema calcula automáticamente el Sumario Estructural y los índices (PTI, DEPI, SCON, etc.)</span></li>
+</ol>
+<div class="note">✓ El módulo no interpreta por vos — eso sigue siendo tu criterio clínico. El módulo elimina los cálculos manuales que llevan tiempo.</div>
+</div></div>
+
+<div class="faq"><div class="faq-q" onclick="toggle(this)">¿Puedo usar la misma ficha para varios pacientes? <span class="arrow">›</span></div>
+<div class="faq-a">Sí. Cada vez que abrís un módulo podés iniciar un nuevo registro. El módulo guarda el historial de los últimos casos en tu computadora, así podés acceder fácilmente a evaluaciones anteriores del mismo paciente.</div></div>
+</div></div>
+
+<!-- SITIO WEB -->
+<div class="cat"><div class="wrap">
+<div class="cat-title"><span>🌐</span>Sitio web y <em>publicación</em></div>
+
+<div class="faq"><div class="faq-q" onclick="toggle(this)">¿El sitio web ya está listo para publicar? <span class="arrow">›</span></div>
+<div class="faq-a">Sí. Cristian ya construyó el sitio completo. Solo falta "subirlo" a internet. El proceso más simple (sin cuentas, sin contraseñas, sin tecnología) es Netlify Drop:
+<ol class="steps">
+  <li><div class="n">1</div><span>Cristian te manda una carpeta (zipeada o por Drive)</span></li>
+  <li><div class="n">2</div><span>Entrás a <a href="https://app.netlify.com/drop" target="_blank">app.netlify.com/drop</a></span></li>
+  <li><div class="n">3</div><span>Arrastrás la carpeta del sitio al área de la página</span></li>
+  <li><div class="n">4</div><span>En 60 segundos tenés un link público para compartir</span></li>
+</ol>
+<div class="note">✓ Esto es completamente gratuito y no necesitás cuenta.</div>
+</div></div>
+
+<div class="faq"><div class="faq-q" onclick="toggle(this)">¿Qué es Netlify y por qué lo recomendamos? <span class="arrow">›</span></div>
+<div class="faq-a">Netlify es una plataforma de hosting (alojamiento de sitios web) gratuita, confiable y muy fácil de usar. Es usada por millones de empresas y startups en todo el mundo. A diferencia del link anterior (bolt.host), el dominio <code>netlify.app</code> es ampliamente reconocido y no lo bloquean los antivirus.</div></div>
+
+<div class="faq"><div class="faq-q" onclick="toggle(this)">¿Puedo tener un dominio propio (.uy o .com)? <span class="arrow">›</span></div>
+<div class="faq-a">Sí. Una vez que el sitio está en Netlify, podés conectarle un dominio propio. Para Uruguay, el dominio <code>espacioludens.uy</code> se registra en ANTEL por aproximadamente $500 UYU por año. Cristian puede configurarlo fácilmente en Netlify en 15 minutos.</div></div>
+
+<div class="faq"><div class="faq-q" onclick="toggle(this)">¿El sitio tiene agenda y cobros online? <span class="arrow">›</span></div>
+<div class="faq-a">Sí. El sitio tiene integración con Calendly (agenda de turnos) y Mercado Pago (cobro online). Ambas herramientas son gratuitas para empezar. La configuración tarda aproximadamente 45 minutos. Las instrucciones detalladas están en la sección "Agenda" de la plataforma.</div></div>
+</div></div>
+
+<!-- WHATSAPP -->
+<div class="cat"><div class="wrap">
+<div class="cat-title"><span>📱</span>WhatsApp Business y <em>chatbot</em></div>
+
+<div class="faq"><div class="faq-q" onclick="toggle(this)">¿Qué es WhatsApp Business y cómo es diferente al WhatsApp que ya tengo? <span class="arrow">›</span></div>
+<div class="faq-a">WhatsApp Business es una versión especial de WhatsApp diseñada para profesionales y empresas. Podés usar tu mismo número. Las diferencias clave:
+<ul style="margin:10px 0 10px 18px;">
+  <li>Mensaje automático de bienvenida cuando alguien te escribe por primera vez</li>
+  <li>Mensaje automático de "fuera de horario" cuando escriben de noche o fin de semana</li>
+  <li>Catálogo de servicios visible en tu perfil</li>
+  <li>Respuestas rápidas con atajos de teclado</li>
+  <li>Estadísticas de mensajes</li>
+</ul>
+Todo esto es gratuito. La app se llama "WhatsApp Business" y está en Play Store y App Store.
+</div></div>
+
+<div class="faq"><div class="faq-q" onclick="toggle(this)">¿Puedo seguir usando WhatsApp normal con el mismo número? <span class="arrow">›</span></div>
+<div class="faq-a">Podés tener WhatsApp Business y WhatsApp normal en el mismo celular pero con números distintos. Si querés usar el mismo número para ambas cosas, tendrías que elegir una sola app. La recomendación es usar WhatsApp Business como tu número profesional principal — tiene todo lo que tiene el normal, más las funciones extras.</div></div>
+
+<div class="faq"><div class="faq-q" onclick="toggle(this)">¿El chatbot del WhatsApp responde por mí automáticamente? <span class="arrow">›</span></div>
+<div class="faq-a">WhatsApp Business permite mensajes automáticos básicos (bienvenida y fuera de horario) que responden solos. Para respuestas más avanzadas (detectar qué quiere la persona y responder en consecuencia), se necesita un sistema más complejo (Twilio + Claude API). La plataforma tiene ambas opciones explicadas:
+<ul style="margin:10px 0 10px 18px;">
+  <li><strong>Fase 1 (gratis):</strong> Mensajes automáticos de WhatsApp Business — responden bienvenida y horario solos</li>
+  <li><strong>Fase 2 (futuro, ~$20 USD/mes):</strong> Bot inteligente que entiende texto libre y responde como Magdalena</li>
+</ul>
+</div></div>
+</div></div>
+
+<!-- LINKEDIN -->
+<div class="cat"><div class="wrap">
+<div class="cat-title"><span>💼</span>LinkedIn y <em>redes profesionales</em></div>
+
+<div class="faq"><div class="faq-q" onclick="toggle(this)">¿Por qué LinkedIn y no otras redes? <span class="arrow">›</span></div>
+<div class="faq-a">Los abogados, estudios jurídicos, fiscales y defensores que pueden derivarte casos usan LinkedIn, no Instagram o TikTok. Es la red de profesionales por excelencia. Tener un perfil completo en LinkedIn significa que cuando alguien busca "psicóloga forense Uruguay" aparecés en los resultados — y además tu nombre aparece en Google.</div></div>
+
+<div class="faq"><div class="faq-q" onclick="toggle(this)">La plataforma tiene un perfil de LinkedIn listo. ¿Lo copio y pego tal cual? <span class="arrow">›</span></div>
+<div class="faq-a">Sí, podés copiarlo directamente. Está redactado para vos específicamente, con tu trayectoria real, tu formación real y tus especialidades reales. Si querés cambiar algo, podés editarlo antes de pegarlo en LinkedIn.</div></div>
+
+<div class="faq"><div class="faq-q" onclick="toggle(this)">¿Cuánto tiempo me llevaría armar el perfil de LinkedIn? <span class="arrow">›</span></div>
+<div class="faq-a">Con el material que ya tiene la plataforma (titular, extracto, experiencia, skills), en 45 minutos tenés un perfil completo y profesional listo. Los posts que ya están escritos los publicás en 5 minutos cada uno.</div></div>
+</div></div>
+
+<!-- PRIVACIDAD -->
+<div class="cat"><div class="wrap">
+<div class="cat-title"><span>🔒</span>Privacidad y <em>datos de pacientes</em></div>
+
+<div class="faq"><div class="faq-q" onclick="toggle(this)">¿Mis datos de pacientes están protegidos por la Ley 18.331? <span class="arrow">›</span></div>
+<div class="faq-a">Sí. La plataforma fue diseñada con este principio como base: los datos clínicos y periciales de tus pacientes nunca salen de tu computadora. No se envían a ningún servidor, no llegan a Cristian, no se comparten con nadie. Esto cumple con la Ley 18.331 de Protección de Datos Personales de Uruguay.
+<div class="note">✓ Lo único que llega a Cristian es tu evaluación de la plataforma y tus preferencias de marca — nunca datos de pacientes.</div>
+</div></div>
+
+<div class="faq"><div class="faq-q" onclick="toggle(this)">¿Qué pasa si cambio de computadora? ¿Los datos de los pacientes se pierden? <span class="arrow">›</span></div>
+<div class="faq-a">Los datos se guardan localmente en tu navegador. Si cambiás de computadora, sí se pierden (si no los exportaste antes). Por eso es importante: siempre que terminás de trabajar con un caso, exportá el informe. El módulo tiene un botón "Exportar" que genera un archivo descargable que podés guardar donde quieras.</div></div>
+
+<div class="faq"><div class="faq-q" onclick="toggle(this)">¿Cristian puede ver lo que hago en la plataforma? <span class="arrow">›</span></div>
+<div class="faq-a">No. Cristian solo recibe:
+<ul style="margin:10px 0 10px 18px;">
+  <li>Una notificación cuando te registrás por primera vez (nombre y email)</li>
+  <li>El reporte de cuestionarios, pero solo si vos se lo mandás</li>
+</ul>
+No tiene acceso a tus sesiones, a tus tests, ni a nada que hagas dentro de la plataforma.
+</div></div>
+</div></div>
+
+<!-- PROBLEMAS TÉCNICOS -->
+<div class="cat"><div class="wrap">
+<div class="cat-title"><span>🔧</span>Problemas <em>técnicos</em></div>
+
+<div class="faq"><div class="faq-q" onclick="toggle(this)">La plataforma no carga o da error. ¿Qué hago? <span class="arrow">›</span></div>
+<div class="faq-a">
+<ol class="steps">
+  <li><div class="n">1</div><span>Recargá la página (F5 o Ctrl+R)</span></li>
+  <li><div class="n">2</div><span>Si no funciona, abrila en Chrome (es el más compatible)</span></li>
+  <li><div class="n">3</div><span>Si sigue sin funcionar, abrí el chat de ayuda (botón verde abajo a la derecha) y describí qué pasó</span></li>
+  <li><div class="n">4</div><span>Si el chat tampoco funciona, mandá un mensaje de WhatsApp a Cristian describiendo qué ves en pantalla</span></li>
+</ol>
+</div></div>
+
+<div class="faq"><div class="faq-q" onclick="toggle(this)">El chat de ayuda no responde. ¿Está roto? <span class="arrow">›</span></div>
+<div class="faq-a">El chat usa la IA de Anthropic (Claude). Si no hay conexión a internet o hay una falla momentánea en el servicio, puede que tarde más de lo normal o no responda. Esperá unos segundos y volvé a intentar. Si el problema persiste, el chat tiene respuestas pre-programadas para las preguntas más comunes que funcionan aunque no haya internet.</div></div>
+
+<div class="faq"><div class="faq-q" onclick="toggle(this)">Perdí mis respuestas a los cuestionarios. ¿Qué hago? <span class="arrow">›</span></div>
+<div class="faq-a">Si borraste el historial del navegador o entraste desde un navegador diferente, las respuestas no van a aparecer. Tendrías que volver a responder los cuestionarios. En el futuro, una vez que termines cada cuestionario, descargá o copiá el reporte antes de cerrar — eso es tu respaldo.
+<div class="warn">⚠️ Consejo: después de terminar cada cuestionario, siempre apretá "Descargar" o "Copiar" y guardá ese archivo en tu Google Drive o en el escritorio.</div>
+</div></div>
+
+<div class="faq"><div class="faq-q" onclick="toggle(this)">¿Cómo contacto a Cristian cuando algo no funciona? <span class="arrow">›</span></div>
+<div class="faq-a">
+<ul style="margin:10px 0 10px 18px;">
+  <li><strong>WhatsApp:</strong> El número de contacto que ya tenés de Cristian</li>
+  <li><strong>Email:</strong> <a href="mailto:cristianmontiel2013@gmail.com">cristianmontiel2013@gmail.com</a></li>
+</ul>
+Cuando le escribas, tratá de describir: ¿qué estabas haciendo?, ¿qué pasó?, ¿qué ves en pantalla? Eso ayuda a resolver más rápido.
+</div></div>
+</div></div>
+
+<div class="footer">
+faq espacio ludens · trabajo de cristian montiel · montevideo 2026
+</div>
+
+<script>
+function toggle(btn){
+  const a=btn.nextElementSibling;
+  const isOpen=a.classList.contains("show");
+  document.querySelectorAll(".faq-a.show").forEach(x=>x.classList.remove("show"));
+  document.querySelectorAll(".faq-q.open").forEach(x=>x.classList.remove("open"));
+  if(!isOpen){a.classList.add("show");btn.classList.add("open");}
+}
+</script>
+</body>
+</html>
